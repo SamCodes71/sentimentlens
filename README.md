@@ -67,16 +67,4 @@ Swap VADER for a Hugging Face transformer, add named-entity recognition with spa
 
 MIT
 
-## Deploying on Render
-
-1. Push this repo to GitHub.
-2. On [render.com](https://render.com): **New → Web Service** → connect the repo.
-3. Settings:
-   - **Build Command:** `./build.sh`
-   - **Start Command:** `gunicorn config.wsgi:application`
-4. Environment variables:
-   - `DJANGO_SECRET_KEY` = any long random string
-   - `DJANGO_DEBUG` = `0`
-   - `PYTHON_VERSION` = `3.12.3`
-
-Note: on the free plan the SQLite database resets on each redeploy, so analysis history is not permanent.
+## Deployed on Render - https://sentimentlens-ogy2.onrender.com/
